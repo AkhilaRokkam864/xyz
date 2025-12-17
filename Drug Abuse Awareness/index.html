@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Drug Abuse Awareness Program</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" id="formSection">
+    <h1>Drug Abuse Awareness Form</h1>
+
+    <form id="awarenessForm">
+        <label>Full Name</label>
+        <input type="text" id="name" required>
+
+        <label>Email</label>
+        <input type="email" id="email" required>
+
+        <label>Age</label>
+        <input type="number" id="age" required>
+
+        <label>Have you attended any awareness program before?</label>
+        <select required>
+            <option value="">Select</option>
+            <option>Yes</option>
+            <option>No</option>
+        </select>
+
+        <label>Do you think drug abuse affects mental health?</label>
+        <select required>
+            <option value="">Select</option>
+            <option>Yes</option>
+            <option>No</option>
+        </select>
+
+        <label>Are you willing to spread awareness?</label>
+        <select required>
+            <option value="">Select</option>
+            <option>Yes</option>
+            <option>No</option>
+        </select>
+
+        <button type="submit">Submit & Get Certificate</button>
+    </form>
+</div>
+
+<!-- CERTIFICATE -->
+<div class="certificate" id="certificateSection">
+    <h1>Certificate of Awareness</h1>
+    <p>This is to certify that</p>
+    <h2 id="certName"></h2>
+    <p>has successfully completed the</p>
+    <h3>Drug Abuse Awareness Program</h3>
+    <p>Date: <span id="date"></span></p>
+
+    <button onclick="window.print()">Download Certificate</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
